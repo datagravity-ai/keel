@@ -9,7 +9,7 @@ require (
 	cloud.google.com/go/storage v1.71.1
 	github.com/Masterminds/semver v1.5.0
 	github.com/alecthomas/kingpin/v2 v2.4.0
-	github.com/aws/aws-sdk-go-v2/config v1.33.25
+	github.com/aws/aws-sdk-go-v2/config v1.33.26
 	github.com/aws/aws-sdk-go-v2/service/ecr v1.69.2
 	github.com/aws/smithy-go v1.28.13
 	github.com/daneharrigan/hipchat v0.0.0-20170512185232-835dc879394a
